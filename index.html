@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta name="description" content="Portfólio pessoal de Taynara Santos Sousa desenvolvedora front-end e back-end">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="author" content="Taynara S.Sousa">
+    <meta name="keywords" content="Portfólio pessoal,projetos digitais, design UI/UX,desenvolvedora web">
+    <meta name="robots" content="index,follow">
+    <title>💜Meu Portfólio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="assets/portfólio.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container__nav">
+            <a href="#" class="nav__logo"></a>
+            <button class="nav__toggle" aria-label="Abrir menu de navegação">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav__menu">
+                <li><a href="#sobre" class="nav__link">Sobre Mim</a></li>
+                <li><a href="#habilidades" class="nav__link">Habilidades</a></li>
+                <li><a href="#projetos" class="nav__link">Projetos</a></li>
+                <li><a href="#interacao" class="nav__link">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+        
+    <main class="container">
+        <header class="perfil fade-in">
+            <img class="perfil__foto" src="assets/foto de perfil.jpg"
+                alt="Foto de rosto de Taynara Santos Sousa sorrindo.">
+            <div class="perfil__texto">
+                <h1 class="name-led">Taynara Santos Sousa</h1>
+                <p>Desenvolvedora Front-End <span class="animated-emoji">💻</span> & Back-End <span
+                        class="animated-emoji">⚙️</span></p>
+            </div>
+        </header>
+
+        <section id="sobre" class="sobre fade-in">
+            <h2>Sobre Mim <span class="animated-emoji">💡</span></h2>
+            <p>
+                Olá! Sou Taynara, estudante de análise e desenvolvimento de sistemas,
+                transformo ideias em códigos e códigos em soluções que encantam as pessoas, sempre pronta para
+                explorar,
+                aprender e inovar!!🚀
+            </p>
+            <button id="btnBiografia" class="btn-biografia">Ver Biografia</button>
+
+
+            <div id="biografia" class="biografia">
+                <p>
+                    “ Desde cedo, a tecnologia me encanta — não apenas pelas telas e códigos, mas pelo poder que ela
+                    tem
+                    de transformar ideias em algo real. Sempre acreditei que cada linha de código pode contar uma
+                    história, resolver um problema e aproximar pessoas.
+                    Foi essa curiosidade que me guiou até Análise e Desenvolvimento de Sistemas, onde descobri o
+                    prazer
+                    de unir lógica, criatividade e inovação para dar vida a projetos que fazem a diferença.
+                    Hoje, sigo explorando novas tecnologias, aprendendo a cada desafio e criando soluções que
+                    inspiram,
+                    conectam e transformam experiências. 🚀”
+                </p>
+            </div>
+        </section>
+
+        <section id="habilidades" class="habilidades fade-in">
+            <h2>Minhas Habilidades <span class="animated-emoji">🛠️</span></h2>
+            <div class="skills-grid">
+                <div class="skill-item">HTML5 & CSS3 <span class="animated-emoji">🎨</span></div>
+                <div class="skill-item">JavaScript (ES6+) <span class="animated-emoji">⚡</span></div>
+                <div class="skill-item">Design Responsivo <span class="animated-emoji">📱</span></div>
+                <div class="skill-item">Git & GitHub <span class="animated-emoji">🐙</span></div>
+                <div class="skill-item">UI/UX Básico <span class="animated-emoji">👀</span></div>
+            </div>
+        </section>
+
+
+        <section class="links fade-in">
+            <p class="scroll-text">Veja alguns dos meus projetos abaixo:</p>
+            <a href="#projetos" class="scroll-down">
+                &#x2193;
+            </a>
+        </section>
+
+        <section id="projetos" class="projetos fade-in">
+            <h2>Projetos <span class="animated-emoji">✨</span></h2>
+            <div class="cards">
+
+                <div class="card" id="projeto1">
+                    <h3>Bank-Card</h3>
+                    <p>Este projeto exibe um cartão digital em 3D com efeito de flip (rotação) ao passar o mouse. O
+                        cartão possui frente e verso, simulando um cartão MasterCard com detalhes visuais realistas,
+                        como chip, nome do titular e faixa magnética.
+
+                        É um ótimo exemplo de uso de HTML e CSS moderno com transformações 3D, blur de fundo
+                        (glassmorphism) e efeitos visuais elegantes.</p>
+                    <a href="https://taynarasantossousa.github.io/Bank-Card/" target="_blank">Ver Projeto</a>
+                </div>
+
+                <div class="card" id="projeto2">
+                    <h3>Profile Card – Taynara Santos Sousa</h3>
+                    <p>Este projeto apresenta um cartão de perfil interativo desenvolvido em HTML e CSS, com foco em
+                        um
+                        design limpo, moderno e visualmente atraente.
+                        O cartão exibe informações pessoais, links para redes sociais e um botão de contato direto
+                        via
+                        WhatsApp.</p>
+                    <a href="https://taynarasantossousa.github.io/Card-UI-Design/" target="_blank">Ver Projeto</a>
+                </div>
+
+                <div class="card" id="projeto3">
+                    <h3>Jogo de Cartas</h3>
+                    <p>Este projeto é uma versão digital do clássico jogo de trunfo, utilizando cartas de baralho
+                        com
+                        atributos. Cada carta possui nome, imagem e atributos, e o objetivo é comparar atributos
+                        entre
+                        cartas para ganhar a rodada. O jogo é feito em HTML, CSS e JavaScript, permitindo que as
+                        cartas
+                        sejam exibidas de forma interativa na tela.</p>
+                    <a href="https://taynarasantossousa.github.io/Jogo-de-Cartas/" target="_blank">Ver Projeto</a>
+                </div>
+
+                <div class="card" id="projeto4">
+                    <h3>Top 10 Lana Del Rey</h3>
+                    <p>Projeto Lana Del Rey - Galeria de Músicas:
+                        Uma página interativa dedicada à Lana Del Rey, com cards de músicas, controle de áudio,
+                        brilhos
+                        animados e um layout responsivo. Ideal para fãs e para projetos de portfólio.</p>
+                    <a href="https://taynarasantossousa.github.io/Cards-Musicais/" target="_blank">Ver
+                        Projeto</a>
+                </div>
+
+                <div class="card" id="projeto5">
+                    <h3>Formulário de Inscrição</h3>
+                    <p>O projeto consiste em um formulário de inscrição de newsletter. O objetivo é praticar a
+                        criação de formulários semanticamente corretos com HTML5 e estilizá-los de forma elegante,
+                        com foco especial no feedback visual fornecido ao usuário quando ele interage com os campos.
+                    </p>
+                    <a href="https://taynarasantossousa.github.io/Formulario-de-inscricao/" target="_blank">Ver
+                        Projeto</a>
+                </div>
+
+                <div class="card" id="projeto6">
+                    <h3>Buscador de Perfis no Github</h3>
+                    <p>Um projeto simples e funcional que permite buscar informações de usuários do GitHub através
+                        da API pública da plataforma. O usuário digita o nome de um perfil e o aplicativo exibe
+                        dados como foto, nome, bio, número de repositórios, seguidores e mais.</p>
+                    <a href="https://taynarasantossousa.github.io/Buscador-de-perfis-do-Github/" target="_blank">Ver
+                        Projeto</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="interacao" class="interacao fade-in">
+            <h2>Gostou do meu trabalho?</h2>
+            <div class="botoes-interacao">
+                <a href="https://github.com/taynarasantossousa" target="_blank" class="btn-github"><i
+                        class="fab fa-github"></i> Segue no GitHub</a>
+                <a href="https://wa.me/5511934448834?text=Olá,%20podemos%20conversar%20agora?" target="_blank"
+                    class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Entre em contato</a>
+                <a href="https://www.linkedin.com/in/taynarasantossousa" target="_blank" class="btn-linkedin"><i
+                        class="fab fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </section>
+
+        <footer class="rodape">
+            <p>&copy; 2025 | Desenvolvido com🖤por Taynara Santos Sousa🖤</p>
+        </footer>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
